@@ -1,0 +1,70 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List App - Hadjrul</title>
+
+  <!--CSS External Link-->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Taildwind CSS CDN-->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+  <main class="wrap"> 
+    <section class="card">
+      
+      <!-- Main Header -->
+      <header class="text-center">
+          <h1 class="text-3xl font-bold">Todo List Application </h1><br>
+      </header>
+
+        <!--Main Content-->
+        <form id="todo-form" class="form" autocomplete="off">
+          <div class="inputs">
+            <input id="todo-input" name="task" type="text" placeholder="Add a todo..." aria-label="Task">
+            <input id="todo-date" name="due" type="date" aria-label="Due date">
+            <button class="btn add" id="add-btn" aria-label="Add task" title="Add task">+</button>
+          </div>
+          
+          <!--Main Filter-->
+          <div class="controls">
+            <div class="left-controls">
+              <input id="filter-input" type="text" placeholder="Filter tasks..." aria-label="Filter tasks">
+              <button class="btn filter" id="filter-btn" type="button">FILTER</button>
+              <button class="btn text-3xl" id="refresh-btn" type="button">&#x21BB;</button>
+            </div>
+            <button class="btn danger" id="delete-all" type="button">DELETE ALL</button>
+          </div>
+        </form>
+
+        <!--Main Table-->
+        <div class="table-wrap" id="table-wrap">
+          <table id="task-table">
+            <thead>
+              <tr>
+                <th>TASK</th>
+                <th>DUE DATE</th>
+                <th>STATUS</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+            <tbody id="task-tbody">
+              <tr class="empty-row"><td colspan="4">No task found</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+  </main>
+
+    <!-- Footer Content -->
+    <footer>
+        <p class="text-center text-gray-400 mt-3">© 2025 Todo List Application</p>
+    </footer>  
+    
+    <!-- JavaScript External Link -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>
